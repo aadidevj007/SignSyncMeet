@@ -1,0 +1,53 @@
+{
+  "hello": {
+    "sequence": ["H", "E", "L", "L", "O"],
+    "confidence": 0.85,
+    "description": "Hello greeting"
+  },
+  "yes": {
+    "sequence": ["Y", "E", "S"],
+    "confidence": 0.90,
+    "description": "Yes affirmation"
+  },
+  "no": {
+    "sequence": ["N", "O"],
+    "confidence": 0.90,
+    "description": "No negation"
+  },
+  "thank_you": {
+    "sequence": ["T", "H", "A", "N", "K", "Y", "O", "U"],
+    "confidence": 0.85,
+    "description": "Thank you expression"
+  },
+  "please": {
+    "sequence": ["P", "L", "E", "A", "S", "E"],
+    "confidence": 0.85,
+    "description": "Please request"
+  },
+  "sorry": {
+    "sequence": ["S", "O", "R", "R", "Y"],
+    "confidence": 0.85,
+    "description": "Sorry apology"
+  },
+  "good": {
+    "sequence": ["G", "O", "O", "D"],
+    "confidence": 0.85,
+    "description": "Good positive"
+  },
+  "bad": {
+    "sequence": ["B", "A", "D"],
+    "confidence": 0.85,
+    "description": "Bad negative"
+  },
+  "help": {
+    "sequence": ["H", "E", "L", "P"],
+    "confidence": 0.85,
+    "description": "Help request"
+  },
+  "welcome": {
+    "sequence": ["W", "E", "L", "C", "O", "M", "E"],
+    "confidence": 0.85,
+    "description": "Welcome greeting"
+  }
+}
+

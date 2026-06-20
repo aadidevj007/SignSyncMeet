@@ -1,0 +1,144 @@
+{
+  "format": "layers-model",
+  "generatedBy": "TensorFlow.js",
+  "convertedBy": "SignSync Meet",
+  "modelTopology": {
+    "class_name": "Sequential",
+    "config": {
+      "name": "sequential_1",
+      "layers": [
+        {
+          "class_name": "Dense",
+          "config": {
+            "name": "dense_1",
+            "trainable": true,
+            "dtype": "float32",
+            "units": 128,
+            "activation": "relu",
+            "use_bias": true,
+            "kernel_initializer": {
+              "class_name": "GlorotUniform",
+              "config": {
+                "seed": null
+              }
+            },
+            "bias_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "kernel_regularizer": null,
+            "bias_regularizer": null,
+            "activity_regularizer": null,
+            "kernel_constraint": null,
+            "bias_constraint": null
+          }
+        },
+        {
+          "class_name": "Dropout",
+          "config": {
+            "name": "dropout_1",
+            "trainable": true,
+            "dtype": "float32",
+            "rate": 0.3,
+            "noise_shape": null,
+            "seed": null
+          }
+        },
+        {
+          "class_name": "Dense",
+          "config": {
+            "name": "dense_2",
+            "trainable": true,
+            "dtype": "float32",
+            "units": 64,
+            "activation": "relu",
+            "use_bias": true,
+            "kernel_initializer": {
+              "class_name": "GlorotUniform",
+              "config": {
+                "seed": null
+              }
+            },
+            "bias_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "kernel_regularizer": null,
+            "bias_regularizer": null,
+            "activity_regularizer": null,
+            "kernel_constraint": null,
+            "bias_constraint": null
+          }
+        },
+        {
+          "class_name": "Dense",
+          "config": {
+            "name": "dense_3",
+            "trainable": true,
+            "dtype": "float32",
+            "units": 30,
+            "activation": "softmax",
+            "use_bias": true,
+            "kernel_initializer": {
+              "class_name": "GlorotUniform",
+              "config": {
+                "seed": null
+              }
+            },
+            "bias_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "kernel_regularizer": null,
+            "bias_regularizer": null,
+            "activity_regularizer": null,
+            "kernel_constraint": null,
+            "bias_constraint": null
+          }
+        }
+      ],
+      "input_layers": [["input_1", 0, 0]],
+      "output_layers": [["dense_3", 0]]
+    },
+    "keras_version": "2.13.1",
+    "backend": "tensorflow"
+  },
+  "weightsManifest": [
+    {
+      "paths": ["weights.bin"],
+      "weights": [
+        {
+          "name": "dense_1/kernel",
+          "shape": [126, 128],
+          "dtype": "float32"
+        },
+        {
+          "name": "dense_1/bias",
+          "shape": [128],
+          "dtype": "float32"
+        },
+        {
+          "name": "dense_2/kernel",
+          "shape": [128, 64],
+          "dtype": "float32"
+        },
+        {
+          "name": "dense_2/bias",
+          "shape": [64],
+          "dtype": "float32"
+        },
+        {
+          "name": "dense_3/kernel",
+          "shape": [64, 30],
+          "dtype": "float32"
+        },
+        {
+          "name": "dense_3/bias",
+          "shape": [30],
+          "dtype": "float32"
+        }
+      ]
+    }
+  ]
+}
+

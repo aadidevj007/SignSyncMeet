@@ -1,0 +1,87 @@
+# ─── Node / Package Managers ─────────────────────
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# ─── Next.js Build Output ────────────────────────
+.next/
+out/
+build/
+dist/
+
+# ─── Testing ─────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Environment Files ───────────────────────────
+# DO NOT commit real API keys or secrets!
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Keep the example template in git:
+!.env.example
+
+# ─── Firebase / Service Accounts ─────────────────
+serviceAccountKey.json
+*-service-account.json
+firebase-debug.log
+.firebase/
+
+# ─── Vercel ──────────────────────────────────────
+.vercel
+
+# ─── TypeScript ──────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+
+# ─── Logs ────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ─── OS Files ────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ─── Editor / IDE ────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Keep shared vscode extensions recommendation:
+!.vscode/extensions.json
+
+# ─── Python / ML (legacy, removed from project) ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pth
+*.onnx
+*.h5
+*.pkl
+.venv/
+venv/
+
+# ─── Misc ────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
+.cache/
+*.pem
+*.key
+*.cert

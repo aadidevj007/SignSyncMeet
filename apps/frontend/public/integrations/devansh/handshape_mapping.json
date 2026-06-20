@@ -1,0 +1,73 @@
+{
+  "fist_right": {
+    "label": "S",
+    "confidence": 0.85,
+    "description": "Fist gesture - letter S"
+  },
+  "open_right": {
+    "label": "B",
+    "confidence": 0.85,
+    "description": "Open hand - letter B"
+  },
+  "point_right": {
+    "label": "A",
+    "confidence": 0.90,
+    "description": "Pointing finger - letter A"
+  },
+  "V_right": {
+    "label": "V",
+    "confidence": 0.90,
+    "description": "V sign - letter V"
+  },
+  "L_right": {
+    "label": "L",
+    "confidence": 0.85,
+    "description": "L shape - letter L"
+  },
+  "OK_right": {
+    "label": "O",
+    "confidence": 0.85,
+    "description": "OK sign - letter O"
+  },
+  "thumbs_up_right": {
+    "label": "T",
+    "confidence": 0.80,
+    "description": "Thumbs up - letter T"
+  },
+  "fist_left": {
+    "label": "S",
+    "confidence": 0.85,
+    "description": "Fist gesture - letter S"
+  },
+  "open_left": {
+    "label": "B",
+    "confidence": 0.85,
+    "description": "Open hand - letter B"
+  },
+  "point_left": {
+    "label": "A",
+    "confidence": 0.90,
+    "description": "Pointing finger - letter A"
+  },
+  "V_left": {
+    "label": "V",
+    "confidence": 0.90,
+    "description": "V sign - letter V"
+  },
+  "L_left": {
+    "label": "L",
+    "confidence": 0.85,
+    "description": "L shape - letter L"
+  },
+  "OK_left": {
+    "label": "O",
+    "confidence": 0.85,
+    "description": "OK sign - letter O"
+  },
+  "thumbs_up_left": {
+    "label": "T",
+    "confidence": 0.80,
+    "description": "Thumbs up - letter T"
+  }
+}
+
